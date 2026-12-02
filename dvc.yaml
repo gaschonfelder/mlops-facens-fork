@@ -63,3 +63,15 @@ stages:
     metrics:
     - reports/comparacao.json:
         cache: false
+
+  # Versão do professor para o estágio compare (mesma lógica do desafio01/compare_models.py).
+  # Fica comentada porque o DVC não aceita dois estágios com a mesma saída (reports/comparacao.json).
+  # compare:
+  #   cmd: python src/compare_models.py
+  #   deps:
+  #   - src/compare_models.py
+  #   - models
+  #   - data/split/test.csv
+  #   metrics:
+  #   - reports/comparacao.json:
+  #       cache: false
