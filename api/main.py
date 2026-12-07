@@ -21,18 +21,18 @@ estado = {}  # o modelo carregado e a versão dele
 
 class Hora(BaseModel):
     """As 12 entradas do modelo para uma hora do dia."""
-    season: int
-    yr: int
-    mnth: int
-    hr: int
-    holiday: int
-    weekday: int
-    workingday: int
-    weathersit: int
-    temp: float
-    atemp: float
-    hum: float
-    windspeed: float
+    season: int = Field(ge=1, le=4, description="estação do ano (1 a 4)")
+    yr: int = Field(ge=0, le=1, description="ano (0 = 2011, 1 = 2012)")
+    mnth: int = Field(ge=1, le=12, description="mês")
+    hr: int = Field(ge=0, le=23, description="hora do dia")
+    holiday: int = Field(ge=0, le=1, description="feriado (0 ou 1)")
+    weekday: int = Field(ge=0, le=6, description="dia da semana (0 = domingo)")
+    workingday: int = Field(ge=0, le=1, description="dia útil (0 ou 1)")
+    weathersit: int = Field(ge=1, le=4, description="clima (1 = limpo ... 4 = chuva forte)")
+    temp: float = Field(ge=0, le=1, description="temperatura normalizada")
+    atemp: float = Field(ge=0, le=1, description="sensação térmica normalizada")
+    hum: float = Field(ge=0, le=1, description="umidade normalizada")
+    windspeed: float = Field(ge=0, le=1, description="velocidade do vento normalizada")
 
 class Previsao(BaseModel):
     cnt: int = Field(description="aluguéis previstos para a hora")
