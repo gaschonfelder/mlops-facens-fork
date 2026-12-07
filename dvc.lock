@@ -136,11 +136,11 @@ stages:
       size: 3333
     - path: models
       hash: md5
-      md5: feb87995e2a0799cd80e094e46d633b4.dir
+      md5: 4d35b709847b49ba12a90c77e60ade9e.dir
       size: 553537
       nfiles: 2
     outs:
     - path: reports/comparacao.json
       hash: md5
-      md5: cf7cb28717c414438b6d778ef30499e5
-      size: 348
+      md5: e2e433e4a12fd62f6f49ea912dcf12b8
+      size: 349
